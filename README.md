@@ -1,6 +1,6 @@
 # Daya Shankar Yadav
 
-I'm doing an MSc in Business Analytics at Atlantic Technological University in Galway (2026-2027).
+I'm doing an MSc in Business Analytics at Atlantic Technological University in Galway (2026-2027). Alongside it I volunteer as a Marketing and Data Analyst at Career Connect Ireland, a non-profit.
 
 Before the MSc I worked as a Systems & Data Analyst intern at Softgyan Technologies in Faridabad. Most of my work there was writing MySQL queries and small Python scripts to process data and automate a few workflows. Before that I led the SEO team at Thaver Tech, where I looked at traffic and keyword data every day and reported results to clients.
 
@@ -9,7 +9,9 @@ I also ran a Facebook page that grew from zero to over 400K followers. Checking 
 Right now I'm:
 - studying for the Microsoft PL-300 (Power BI) exam
 - practising SQL and Python
-- working on my first projects, which I'll add here
+- adding projects here as I finish them
+
+My first project here is the [Google Ads Headline Generator](https://github.com/dayashankaryadav-data/google-ads-headline-generator), a small Python app that writes short ad headlines for non-profits and checks their length.
 
 Tools: SQL (MySQL), Python, Power BI, Excel
 
