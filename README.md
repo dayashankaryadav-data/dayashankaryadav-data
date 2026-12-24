@@ -2,7 +2,7 @@
 
 I'm doing an MSc in Business Analytics at Atlantic Technological University in Galway (2026-2027). Alongside it I volunteer as a Marketing and Data Analyst at Career Connect Ireland, a non-profit.
 
-Before the MSc I worked as a Systems & Data Analyst intern at Softgyan Technologies in Faridabad. Most of my work there was writing MySQL queries and small Python scripts to process data and automate a few workflows. Before that I led the SEO team at Thaver Tech, where I looked at traffic and keyword data every day and reported results to clients.
+Before the MSc I worked as a Systems & Data Analyst intern at Softgyan Technologies in Faridabad. Most of my work there was writing MySQL queries and small Python scripts to process data and automate a few workflows. Before that I led the SEO and marketing team at Thaver Tech. The whole team reported to me, and I handled the interviews and training. I also looked at traffic and keyword data every day and reported results to clients.
 
 I also ran a Facebook page that grew from zero to over 400K followers. Checking reach and watch time to decide what to post next is what got me interested in data in the first place.
 
