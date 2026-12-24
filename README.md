@@ -11,7 +11,7 @@ Right now I'm:
 - practising SQL and Python
 - adding projects here as I finish them
 
-My first project here is the [Google Ads Headline Generator](https://github.com/dayashankaryadav-data/google-ads-headline-generator), a small Python app that writes short ad headlines for non-profits and checks their length.
+My first project here is the [Google Ads Headline Generator](https://github.com/dayashankaryadav-data/google-ads-headline-generator), a small Python app that writes short ad headlines for non-profits and checks their length. There is also my [Retail Sales Visualisation](https://github.com/dayashankaryadav-data/retail-sales-visualisation), a Python notebook with five charts and two recommendations.
 
 Tools: SQL (MySQL), Python, Power BI, Excel
 
